@@ -1,0 +1,20 @@
+EJERCICIO 1 - HALLAZGOS Y CONCLUSIONES
+======================================
+
+RESULTADOS
+----------
+Se ejecutaron los dos escenarios y ambos pasaron. Con el usuario standard_user se puede hacer una compra completa, desde el ingreso hasta el mensaje de confirmación.
+
+HALLAZGOS
+---------
+1. Los precios que aparecen en el catálogo son los mismos que llegan al carrito, y el subtotal del resumen corresponde a la suma de los dos productos.
+2. El formulario de compra no deja continuar sin el código postal y muestra el mensaje "Error: Postal Code is required".
+3. El mensaje final en el sitio está escrito como "Thank you for your order!", mientras que el enunciado lo trae en mayúsculas. Como el texto es el mismo, la prueba lo valida sin tener en cuenta esa diferencia.
+4. Los elementos del sitio tienen un atributo llamado data-test. Se aprovechó para ubicarlos, ya que así la prueba no se daña si cambian los estilos de la página.
+
+CONCLUSIONES
+------------
+1. El flujo de compra funciona bien para lo que pedía el ejercicio y no se encontraron defectos en los pasos revisados.
+2. Se eligió Playwright porque el enunciado permitía usar otro framework y porque espera a que cada elemento esté listo antes de usarlo. La pausa entre acciones se agregó únicamente para poder ver la ejecución.
+3. Para confirmar que las validaciones sirven, se cambió a propósito el mensaje esperado del escenario fallido. La prueba falló, como debía, y guardó la captura del error.
+4. Solo se probó con standard_user en Chrome. Quedaría pendiente repetir el flujo con los otros usuarios que ofrece el sitio y en otros navegadores.

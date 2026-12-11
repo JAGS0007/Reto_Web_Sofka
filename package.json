@@ -1,0 +1,18 @@
+{
+  "name": "reto-sofka-web",
+  "version": "1.0.0",
+  "description": "Prueba E2E de compra en Sauce Demo con Playwright y POM",
+  "scripts": {
+    "test": "playwright test",
+    "report": "playwright show-report reportes/html",
+    "typecheck": "tsc --noEmit"
+  },
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.63.0",
+    "@types/node": "^26.6.12",
+    "dotenv": "^18.0.10",
+    "typescript": "^7.0.2"
+  },
+  "private": true
+}
