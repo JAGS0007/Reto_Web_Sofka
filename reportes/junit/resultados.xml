@@ -1,0 +1,40 @@
+<testsuites id="" name="" tests="2" failures="0" skipped="0" errors="0" time="31.32975099999993">
+<testsuite name="compra.spec.ts" timestamp="2026-12-11T04:52:51.699Z" hostname="" tests="2" failures="0" skipped="0" time="29.435" errors="0">
+<testcase name="Flujo de compra en Sauce Demo › Escenario exitoso | Compra de dos productos hasta la confirmacion" classname="compra.spec.ts" time="15.375">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\..\test-results\compra-Flujo-de-compra-en--f25e0-uctos-hasta-la-confirmacion\attachments\01-pagina-de-login-png-590227818371ec7a8af702c6155d4c25a21dd149.png]]
+
+[[ATTACHMENT|..\..\test-results\compra-Flujo-de-compra-en--f25e0-uctos-hasta-la-confirmacion\attachments\02-catalogo-png-d895146f1bc2e2de4b737c71e361aaf6abf3fea9.png]]
+
+[[ATTACHMENT|..\..\test-results\compra-Flujo-de-compra-en--f25e0-uctos-hasta-la-confirmacion\attachments\03-productos-agregados-png-4ab4a079c4c71f390a5cde25a6da0f1d30e8c49b.png]]
+
+[[ATTACHMENT|..\..\test-results\compra-Flujo-de-compra-en--f25e0-uctos-hasta-la-confirmacion\attachments\04-carrito-png-7972b0ede2a2fd6dfbd67d6a36a2b3f980d45a9f.png]]
+
+[[ATTACHMENT|..\..\test-results\compra-Flujo-de-compra-en--f25e0-uctos-hasta-la-confirmacion\attachments\05-formulario-diligenciado-png-12b74d6da5bd07b00bd123371c954c9f704db3e0.png]]
+
+[[ATTACHMENT|..\..\test-results\compra-Flujo-de-compra-en--f25e0-uctos-hasta-la-confirmacion\attachments\06-resumen-de-compra-png-c91dd6fb317e660b4b4849f8bc007eecb734d41e.png]]
+
+[[ATTACHMENT|..\..\test-results\compra-Flujo-de-compra-en--f25e0-uctos-hasta-la-confirmacion\attachments\07-compra-confirmada-png-4c3033aece4e8ec25d1bc1c4893a9113109a7291.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Flujo de compra en Sauce Demo › Escenario fallido | La compra se rechaza sin codigo postal" classname="compra.spec.ts" time="14.06">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\..\test-results\compra-Flujo-de-compra-en--d4093-e-rechaza-sin-codigo-postal\attachments\01-pagina-de-login-png-01b150ad07b2a80c2d0bcfdc6e72cbc4253bb4ba.png]]
+
+[[ATTACHMENT|..\..\test-results\compra-Flujo-de-compra-en--d4093-e-rechaza-sin-codigo-postal\attachments\02-catalogo-png-88d9f5a5c8351ec342d1eff4b2189a7b2584ac23.png]]
+
+[[ATTACHMENT|..\..\test-results\compra-Flujo-de-compra-en--d4093-e-rechaza-sin-codigo-postal\attachments\03-productos-agregados-png-c8dc150952e09ffd08b761882b6e8f4569aafe25.png]]
+
+[[ATTACHMENT|..\..\test-results\compra-Flujo-de-compra-en--d4093-e-rechaza-sin-codigo-postal\attachments\04-carrito-png-b7f8c1de23b56055dadb56311fab89a040bdeafc.png]]
+
+[[ATTACHMENT|..\..\test-results\compra-Flujo-de-compra-en--d4093-e-rechaza-sin-codigo-postal\attachments\05-formulario-sin-codigo-postal-png-79c3f410009f6c4550c0a923c1d51dcb469c2947.png]]
+
+[[ATTACHMENT|..\..\test-results\compra-Flujo-de-compra-en--d4093-e-rechaza-sin-codigo-postal\attachments\06-mensaje-de-error-png-cc2f7bd1f34d1918d7e2e3e5f80fb6a2eb73b998.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>
